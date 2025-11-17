@@ -63,7 +63,7 @@ Create an Android application that includes Login and Registration screens using
     <td><img width="400" height="828" alt="image" src="https://github.com/user-attachments/assets/a98926ad-01f0-4ad9-a8c8-784575a0e917" />
 </td>
     <td>
-      <img width="384" height="828" alt="image" src="https://github.com/user-attachments/assets/3d0720ac-d2b8-4ef9-967f-2e4f3f517da7" />
+      <img width="336" height="757" alt="image" src="https://github.com/user-attachments/assets/1d6106c6-4a99-4bae-ae92-f217df86fad1" />
     </td>
   </tr>
 </table>
